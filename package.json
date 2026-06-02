@@ -1,0 +1,17 @@
+{
+  "name": "53stations-investor-automation",
+  "version": "1.0.0",
+  "description": "Playwright test automation for 53stations Investor portal",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "dotenv": "^17.4.2",
+    "pdf-parse": "^1.1.1",
+    "typescript": "^5.7.0"
+  }
+}
